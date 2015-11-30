@@ -1,0 +1,5 @@
+11/30(월) 1일차
+ftp server : 192.168.2.141
+수업 소스 : https://github.com/ioacademy-jikim/kernel
+kernel version : kernel 3.10dd
+
